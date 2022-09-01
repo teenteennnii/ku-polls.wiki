@@ -1,16 +1,19 @@
-# Blackground (draft)
-KU staff and students often want to conduct polls or surveys within KU or a community inside of KU. These polls or surveys provide input for making decisions, planning events, and learning others' preferences and ideas. <br>
+# Blackground
+KU staff and students often want to conduct polls or surveys within KU or a community inside of KU. These polls or surveys provide input for making decisions, planning events, and learning others' preferences and ideas.
+
+The most common poll/survey questions are multiple choice, where the poll taker selects from a list of choices. Some poll questions accept a free-form textual response.
 
 There are applications for this on the Internet, such as Google Forms and SurveyMonkey, but they all have limitations or unwanted features.
-Google Forms is clumsy and has no automatic way to set a start and end date. <br>
+Google Forms is clumsy and has no automatic way to set a start and end date.
 
 SurveyMonkey has limits on free forms, including limits on the number of survey items and number of responses. And no way to limit respondents to people at KU. <br>
 
 # Vision (draft)
-For the KU community, including employees and students who wish to conduct surveys and polls within the community.
-The KU-polls is a web application that allows people to create or participate in polls and surveys, and view or modify one's choice any time during the polling period. 
-Unlike google forms or SurveyMonkey, that is no automatic on/off polls system or you have to pay extra to use the extra features.
-Our products can set a time to open/close polls and can use an unlimited number of polls.<br>
+For the KU community who want to conduct surveys and polls within the community, our product is an easy to use web application that allows people to create or participate in polls and surveys, and view or modify one's choice any time during the polling period.
+    1. Landing page shows a list of available poll questions: To add pic
+
+    2. Authenticated user can submit his choice on a poll. In this mock-up the user has not authenticated yet, so there is a "Please Login" link instead of "Submit Vote" button: To add pic
+<br>
 
 # Main Features (draft)
 1. An authorized person can create poll or survey questions with multiple choices and a specified start and stop date (the polling period). These date are optional; if not specified then a poll remains open indefinitely. <br>
