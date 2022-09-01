@@ -8,8 +8,8 @@ SurveyMonkey has limits on free forms, including limits on the number of survey 
 
 # Vision
 For the KU community, including employees and students who wish to conduct surveys and polls within the community. <br>
-The KU-polls is a web application that allows people to create or participate in polls and surveys, and view or modify one's choice any time during the polling period. <br>
-Unlike google forms or SurveyMonkey, that is no automatic on/off polls system or you have to pay extra to use the extra features. <br>
+The KU-polls is a web application that allows people to create or participate in polls and surveys, and view or modify one's choice any time during the polling period. 
+Unlike google forms or SurveyMonkey, that is no automatic on/off polls system or you have to pay extra to use the extra features.
 Our products can set a time to open/close polls and can use an unlimited number of polls.<br>
 
 # Main Features (draft)
