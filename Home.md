@@ -1,4 +1,6 @@
 Project documentation for the KU polls web application project.
 
-- [[Vision Statement]] - link to another wiki page <br>
+- [[Vision Statement]]
 - [[Requirements]]
+- [[Project Plan]]
+- [[Iteration 1 Plan]]
