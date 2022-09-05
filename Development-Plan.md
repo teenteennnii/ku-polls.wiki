@@ -1,6 +1,6 @@
 The application will be implemented in 3 iterations. Each iteration has a duration of 1 week.
 <br>
-# Timeline
+## Timeline
 
 | Iteration  | Features |
 |:-------------------------|----------|
@@ -25,7 +25,7 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |   | Provide instructions for installing and running application. |
 |   | Provide sample data for polls, and instructions how to import it. |
 
-# Milestones
+## Milestones
 | Iteration  | Milestone |
 |:-------------------------|----------|
 | 1 | Application displays a list of active polls and allows voting on each poll. |
@@ -36,7 +36,7 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 | 3 | Users can login and logout. |
 |   | Logged-in users can vote, but allowed only 1 vote per poll. User can change his/her vote on a poll. |
 
-# Software Process
+## Software Process
 - Iterative and Incremental Development with 1 week iterations
 - Iteration plan with goal, milestones, and tasks updated before start of each iteration
 - Project board and Issue Tracker are kept up-to-date and show actual status
@@ -44,7 +44,7 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 - Unit testing and code review of all code
 - Retrospective at the end of each week. A summary of findings is added to each Iteration Plan.
 
-# Technology and Tools
+## Technology and Tools
 - Python - programming language for server-side web application.
 - Django web framework used for the application.
 - Python extensions as needed, such as `python-decouple` to externalize configuration.
@@ -54,6 +54,6 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 - Pydev IDE (Eclipse) for coding.
 - Add your own technology & tools. You should update this during the project if you add/change your tools.
 
-# Open Issues
+## Open Issues
 - How to respond to Pull Requests on an individual project?
 - Do we have time to add deployment to a cloud service?
