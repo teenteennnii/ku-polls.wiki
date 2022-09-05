@@ -5,7 +5,7 @@ A working web app that displays poll questions, allows a visitor to select a pol
 To be add.
 
 # Tasks
-To be add.
+See [Project Board for Iteration 1](https://github.com/nicenicegame/ku-polls/projects/1).
 
 # Evaluation Criteria
 To be add.
