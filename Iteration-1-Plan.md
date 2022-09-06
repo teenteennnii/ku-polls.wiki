@@ -20,4 +20,4 @@ See [Project Board for Iteration 1](https://github.com/users/teenteennnii/projec
 7. Application has some CSS styling and text is easy to read.
 
 ## Retrospective Summary
-To be add.
+I've had a file linking error. So hopefully you'll read the instructions and follow them carefully.
