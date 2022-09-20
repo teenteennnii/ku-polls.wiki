@@ -10,3 +10,5 @@ user can vote only one vote on each polls, but that vote may be changed after it
 1. user can vote one vote per user
 2. user can modify a vote before its expired
 
+## Retrospective Summary
+I learned more software process with django and html. I divided the tasks into smaller tasks and added them to the project board, that made it easier for me to plan them. You have to be very careful when working in model.py. When adding code, you must migrate every time so your program doesn't crash.
