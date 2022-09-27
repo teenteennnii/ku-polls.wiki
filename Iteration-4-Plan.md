@@ -5,11 +5,7 @@ Prepare instructions for administrators to install this web application and prov
 None
 
 ## Acceptance Criteria
-Repository contains installation scripts.
-Installation scripts works on major operating systems.
-README.md contains instructions on setting up and running the application.
-Data fixtures can be applied to the database on setup.
-Source code is formatted conforming to code styling standards.
-Everything works (deployable) on the iteration4 branch and must be merged into master.
+1 have install dependency
+2 code have a good quality code checking with flake8
 
 ## Retrospective
