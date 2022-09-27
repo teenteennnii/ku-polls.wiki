@@ -5,7 +5,7 @@ Prepare instructions for administrators to install this web application and prov
 None
 
 ## Acceptance Criteria
-1 have install dependency
-2 code have a good quality code checking with flake8
+1. have install dependency 
+2. code have a good quality code checking with flake8
 
 ## Retrospective
