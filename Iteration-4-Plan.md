@@ -2,9 +2,7 @@
 Prepare instructions for administrators to install this web application and provide data fixtures for first time installs.
 
 ## Features
-Administrators can easily install this application via scripts provided in the repository.
-Administrators can apply data fixtures that are provided in the repository.
-Repository has instructions for installation and running the application.
+None
 
 ## Acceptance Criteria
 Repository contains installation scripts.
